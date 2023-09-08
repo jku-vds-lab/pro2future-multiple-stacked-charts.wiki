@@ -118,6 +118,11 @@ Sets the minimum Y-axis value of the plot.
 ### Fixed Y-Maximum and Maximum Y-Value
 Similar to [Fixed Y-Minimum](#fixed-y-minimum) and [Minimum Y-Value](#minimum-y-value) but for the top value of the Y-axis.
 
+### Y-Scale SI-Prefix
+Toggles if the Y-Scale ticks should be formated with an SI-Prefix. If the setting is enabled 1500 would be displayed as 1.5k for example.
+
+### Y-Scale Precision
+Sets the Precision for the Y-Scale ticks. If [Y-Scale SI-Prefix](#y-scale-si-prefix) is enabled the number accounts for the total number of digits. If it is disabled, the number accounts for the decimal places.
 
 ## Tooltip Title Settings
 For each data column in the [Tooltips](#tooltips) field a title can be defined that is displayed in the tooltip information next to the corresponding value when hovering over a data point.
